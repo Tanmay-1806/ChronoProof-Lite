@@ -1,0 +1,367 @@
+{
+  "schema": "chronoproof-portable-bundle-v1",
+  "entry": {
+    "seq": 1,
+    "ts": "2026-01-01T00:00:00Z",
+    "model_id": "alpha-momentum",
+    "kind": "checkpoint",
+    "payload_json": "{\"residual\":-0.007933,\"scenario\":\"normal\",\"signal\":-0.003562,\"step\":0,\"turnover\":0.185898,\"weight_0\":0.127267,\"weight_1\":-0.070844,\"weight_2\":0.039178}",
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "entry_hash": "6c67c4bb65f1a28444618dd0a1b94338baa73b364be96705492756b91cbd73dc"
+  },
+  "merkle": {
+    "anchored": true,
+    "batch_id": 1,
+    "merkle_root": "2f7a19c4fe7661f5714642859213d6542560bdef29fb5c38bd7c431bbc222206",
+    "leaf": "86a5b846403c7a275b6fe4e908e090aa8c102f758cf87f447b8fb197ac25ae16",
+    "proof": [
+      {
+        "sibling": "73c0752b6f9cb3a4ab2ae45998edf3886a5e5fad1e0b7bc7ba61b0802ce48793",
+        "side": "right"
+      },
+      {
+        "sibling": "3e7de52c7fa80f1fd9670eb870161324846c49127606096ddcdb93c72ad17fda",
+        "side": "right"
+      },
+      {
+        "sibling": "766107c4a10f4a5d29a0f17ce5d6bfbc3d212afe67c62e3350f0fe83c142e54d",
+        "side": "right"
+      }
+    ]
+  },
+  "receipt": {
+    "id": 1,
+    "batch_id": 1,
+    "merkle_root": "2f7a19c4fe7661f5714642859213d6542560bdef29fb5c38bd7c431bbc222206",
+    "op_return_script": "6a202f7a19c4fe7661f5714642859213d6542560bdef29fb5c38bd7c431bbc222206",
+    "payload_bytes": 32,
+    "tx_hash": "9d3c614c62ea5f5c6f26284e0977265cce155ee325e003d5cf966ef80540bb75",
+    "block_height": 900001,
+    "k_interval": 8,
+    "exposure_entries": 8,
+    "assumed_vbytes": 180,
+    "assumed_fee_sats": 2700,
+    "created_ts": "2026-12-03T07:29:54Z",
+    "simulated": 1
+  },
+  "attestation": {
+    "seq": 1,
+    "entry_hash": "6c67c4bb65f1a28444618dd0a1b94338baa73b364be96705492756b91cbd73dc",
+    "bundle": {
+      "blinding": "ff5f1b31564b0c44d217e2d6aabf2c5b2eb85f34a49b767f931b9b48c2e5c282",
+      "commitment": "d3a6e0e8936a5799e2ede4aab95c455337a7b5d9785097d8c3b9cb004c85229f",
+      "commitment_scheme": "salted-sha256-demo-v2",
+      "fingerprint": [
+        {
+          "hash": "029a7c72",
+          "k": 5,
+          "pos": 2
+        },
+        {
+          "hash": "0e4676ce",
+          "k": 5,
+          "pos": 6
+        },
+        {
+          "hash": "03bce49e",
+          "k": 5,
+          "pos": 7
+        },
+        {
+          "hash": "12912ad4",
+          "k": 5,
+          "pos": 10
+        },
+        {
+          "hash": "07b05988",
+          "k": 5,
+          "pos": 12
+        },
+        {
+          "hash": "0ae22137",
+          "k": 5,
+          "pos": 13
+        },
+        {
+          "hash": "0cef3e45",
+          "k": 5,
+          "pos": 15
+        },
+        {
+          "hash": "14065148",
+          "k": 5,
+          "pos": 16
+        },
+        {
+          "hash": "0e040c3e",
+          "k": 5,
+          "pos": 20
+        },
+        {
+          "hash": "10d8adb1",
+          "k": 5,
+          "pos": 22
+        },
+        {
+          "hash": "16213b49",
+          "k": 5,
+          "pos": 23
+        },
+        {
+          "hash": "060fb72e",
+          "k": 5,
+          "pos": 27
+        },
+        {
+          "hash": "06a23901",
+          "k": 5,
+          "pos": 28
+        },
+        {
+          "hash": "12865348",
+          "k": 5,
+          "pos": 31
+        },
+        {
+          "hash": "0bd5c3c4",
+          "k": 5,
+          "pos": 33
+        },
+        {
+          "hash": "0a85c5d1",
+          "k": 5,
+          "pos": 35
+        },
+        {
+          "hash": "09b6637d",
+          "k": 5,
+          "pos": 37
+        },
+        {
+          "hash": "045c2e39",
+          "k": 5,
+          "pos": 40
+        },
+        {
+          "hash": "10debbb9",
+          "k": 5,
+          "pos": 42
+        },
+        {
+          "hash": "0c672b6f",
+          "k": 5,
+          "pos": 45
+        },
+        {
+          "hash": "12912ad4",
+          "k": 5,
+          "pos": 49
+        },
+        {
+          "hash": "07b05988",
+          "k": 5,
+          "pos": 51
+        },
+        {
+          "hash": "0ae22133",
+          "k": 5,
+          "pos": 52
+        },
+        {
+          "hash": "0ceb3240",
+          "k": 5,
+          "pos": 54
+        },
+        {
+          "hash": "07ccf093",
+          "k": 5,
+          "pos": 57
+        },
+        {
+          "hash": "10e9cfc4",
+          "k": 5,
+          "pos": 61
+        },
+        {
+          "hash": "0a96e3c9",
+          "k": 5,
+          "pos": 65
+        },
+        {
+          "hash": "08ce43a9",
+          "k": 5,
+          "pos": 68
+        },
+        {
+          "hash": "02649d54",
+          "k": 5,
+          "pos": 71
+        },
+        {
+          "hash": "0bb19c85",
+          "k": 5,
+          "pos": 73
+        },
+        {
+          "hash": "0e89d294",
+          "k": 5,
+          "pos": 75
+        },
+        {
+          "hash": "12942ed8",
+          "k": 5,
+          "pos": 79
+        },
+        {
+          "hash": "0ae32b3e",
+          "k": 5,
+          "pos": 81
+        },
+        {
+          "hash": "09da10b2",
+          "k": 5,
+          "pos": 85
+        },
+        {
+          "hash": "02d4c7af",
+          "k": 5,
+          "pos": 88
+        },
+        {
+          "hash": "14e6c1b4",
+          "k": 5,
+          "pos": 90
+        },
+        {
+          "hash": "0668327d",
+          "k": 5,
+          "pos": 94
+        },
+        {
+          "hash": "0f0109c2",
+          "k": 5,
+          "pos": 97
+        },
+        {
+          "hash": "0ae3253a",
+          "k": 5,
+          "pos": 101
+        },
+        {
+          "hash": "039a340b",
+          "k": 5,
+          "pos": 104
+        },
+        {
+          "hash": "029c30f0",
+          "k": 5,
+          "pos": 106
+        },
+        {
+          "hash": "14e6c1b4",
+          "k": 5,
+          "pos": 110
+        },
+        {
+          "hash": "0668327e",
+          "k": 5,
+          "pos": 114
+        },
+        {
+          "hash": "10040cc0",
+          "k": 5,
+          "pos": 117
+        },
+        {
+          "hash": "07b0598f",
+          "k": 5,
+          "pos": 121
+        },
+        {
+          "hash": "0ae22837",
+          "k": 5,
+          "pos": 122
+        },
+        {
+          "hash": "13fd4445",
+          "k": 5,
+          "pos": 124
+        },
+        {
+          "hash": "0afeb83b",
+          "k": 5,
+          "pos": 127
+        },
+        {
+          "hash": "14e6c1b4",
+          "k": 5,
+          "pos": 131
+        },
+        {
+          "hash": "0668327f",
+          "k": 5,
+          "pos": 135
+        },
+        {
+          "hash": "11070fc4",
+          "k": 5,
+          "pos": 138
+        },
+        {
+          "hash": "0ae2243c",
+          "k": 5,
+          "pos": 142
+        },
+        {
+          "hash": "0ffa4346",
+          "k": 5,
+          "pos": 144
+        }
+      ],
+      "fingerprint_commitment": "0f8bcad3d00ab02a54924ef222e4f93a67e994ec3cd1dcd1fdd279c03d2dc25f",
+      "proof": {
+        "binding": "77412a40763dc28e7163f04b4ad25ff8385d9aac7e42334cf2935f9eb6531cc6",
+        "curve": "BN254-simulated",
+        "privacy": {
+          "attested": [
+            "payload commitment",
+            "winnowing-fingerprint commitment",
+            "ledger entry hash",
+            "Merkle root once the batch is sealed, otherwise the explicit unanchored state"
+          ],
+          "hidden": [
+            "raw model weights and checkpoint payload",
+            "winnowing preimage",
+            "commitment blinding factor"
+          ],
+          "production_note": "This is a structured simulator, not a BN254 pairing check. Real Groth16 proving time tracks circuit size, which is why a production trading log would prove checkpoints and fold them with Nova, Halo 2, or PLONK instead of running a full proof on every tick."
+        },
+        "proof": {
+          "pi_a": "61e1db24fa65726aee196024c64795bb7fab46143d768bd0df54fbcad03822ba",
+          "pi_b": "3e137c4de005886229082ca36c3f843d49344fe01ff7496d971282148da920a4",
+          "pi_c": "77a21965306ef4e5a91e10ce127e4de8859e96cef21e5cd99aa22632d8f8253f"
+        },
+        "protocol": "groth16-sim-v1",
+        "public": {
+          "curve": "BN254-simulated",
+          "entry_hash": "6c67c4bb65f1a28444618dd0a1b94338baa73b364be96705492756b91cbd73dc",
+          "fingerprint_commitment": "0f8bcad3d00ab02a54924ef222e4f93a67e994ec3cd1dcd1fdd279c03d2dc25f",
+          "merkle_root": "2f7a19c4fe7661f5714642859213d6542560bdef29fb5c38bd7c431bbc222206",
+          "payload_commitment": "d3a6e0e8936a5799e2ede4aab95c455337a7b5d9785097d8c3b9cb004c85229f",
+          "protocol": "groth16-sim-v1"
+        },
+        "simulated": true
+      }
+    }
+  },
+  "witness_head": {
+    "epoch": 2,
+    "hmac_sha256": "0cdff3180a66c9c10e514c198288dd956c0527fbaad11c31b44d328ba11c1752",
+    "last_batch_id": 22,
+    "last_entry_hash": "1a252de6e866a83e58357470e103968e5e9e2a2b41522c2072bdfb3c948f2d40",
+    "last_merkle_root": "dd72c93b6f48ee64a5d349205b32fc0d1aa92b04fd00b614dc1d412bebeac92c",
+    "last_seq": 180,
+    "reason": "append_records",
+    "updated_ts": "2026-12-03T07:29:54Z"
+  }
+}

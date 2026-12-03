@@ -1,0 +1,7 @@
+model_id,step,weight_0,weight_1,weight_2,signal,turnover,residual
+alpha-momentum,100,0.138,-0.071,0.041,0.012,0.181,0.002
+alpha-reversion,100,0.205,-0.042,0.046,-0.009,0.188,-0.003
+alpha-micro,100,0.279,-0.011,0.039,0.017,0.172,0.001
+alpha-momentum,101,0.141,-0.069,0.040,0.014,0.179,0.001
+alpha-reversion,101,0.208,-0.040,0.045,-0.007,0.190,-0.002
+alpha-micro,101,0.281,-0.012,0.041,0.018,0.174,0.002
