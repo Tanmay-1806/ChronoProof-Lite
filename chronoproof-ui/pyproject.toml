@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronoproof-ui"
+version = "0.0.1"
+description = "Interactive React and GSAP cryptographic components for ChronoProof-Lite"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "ChronoProof Team", email = "dev@chronoproof.local" }]
+dependencies = ["streamlit >= 1.51"]
+
+[tool.setuptools.packages.find]
+include = ["chronoproof_ui*"]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.package-data]
+chronoproof_ui = ["frontend/build/**/*", "pyproject.toml"]

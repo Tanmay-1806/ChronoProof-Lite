@@ -1,0 +1,2 @@
+recursive-include chronoproof_ui/frontend/build *
+include pyproject.toml

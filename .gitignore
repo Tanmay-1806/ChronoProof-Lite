@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.agents/
+.streamlit/secrets.toml
+data/*.db
+data/*.db-*
+data/.witness/
+chronoproof-ui/build/
+chronoproof-ui/chronoproof_ui/frontend/node_modules/
+chronoproof-ui/*.egg-info/
+.DS_Store
